@@ -1,0 +1,14 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: #f6f8f7; color: #00425f; font: 1rem/1.5 system-ui, sans-serif; }
+main { width: min(68rem, 92%); margin: 3rem auto; }
+header { margin-bottom: 2rem; }
+header p { margin: .3rem 0; }
+h1 { margin: .2rem 0; font-size: clamp(2rem, 5vw, 3.6rem); line-height: 1.1; }
+.eyebrow { font-size: .75rem; font-weight: 700; letter-spacing: .13em; text-transform: uppercase; }
+#board { display: grid; gap: 1rem; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+section { padding: 1rem; background: #ecedeb; border: 1px solid #fff; border-radius: 1rem; }
+h2 { font-size: 1.1rem; margin: 0 0 .8rem; }
+ul { list-style: none; padding: 0; margin: 0; }
+li { padding: .8rem; background: #fff; border-radius: .6rem; overflow-wrap: anywhere; }
+li + li { margin-top: .6rem; }
+@media (max-width: 42rem) { #board { grid-template-columns: 1fr; } }
